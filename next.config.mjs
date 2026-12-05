@@ -1,0 +1,1 @@
+export default {outputFileTracingIncludes:{'/api/portrait':['./IMG_3333.jpeg']}};
